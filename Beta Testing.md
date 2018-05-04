@@ -1,5 +1,3 @@
-# Beta Testing
-
 We have a current need for testing the following:
 
 - Merge
@@ -20,7 +18,7 @@ To submit one of these requests, we ask that you click on the feedback question 
 
 ![Feedback button](images/betatest-submit.png)
 
-Please fill out the form that appears with your comments and contact info.  If we need more information, we may contact you directly to get a better understanding.  Also, we may contact you to report changes based on your feedback and ask you to test the feature again once we've changed it.
+Please fill out the form (shown below) that appears with your comments and contact info.  If we need more information, we may contact you directly to get a better understanding.  Also, we may contact you to report changes based on your feedback and ask you to test the feature again once we've changed it.
 
 ![Feedback form](images/betatest-form.png)
 
