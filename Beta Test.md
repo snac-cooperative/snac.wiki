@@ -8,6 +8,23 @@ We have a current need for testing the following:
 
 ## Reporting issues as a Beta Tester
 
+In the course of beta testing, please submit any comments and problems you come across in the course of attempting any features.  These comments could include:
+
+- Bugs or error messages incurred
+- You attempted to do something but the system didn't do what you expected
+- Times when the method for attempting an action seems confusing or difficult
+- Parts of the interface that have confusing labels or instructions
+- Any interface changes that would help understand the task at hand
+
+To submit one of these requests, we ask that you click on the feedback question mark bubble at the bottom right of the screen.
+
+![Feedback button](images/betatest-submit.png)
+
+Please fill out the form that appears with your comments and contact info.  If we need more information, we may contact you directly to get a better understanding.  Also, we may contact you to report changes based on your feedback and ask you to test the feature again once we've changed it.
+
+![Feedback form](images/betatest-form.png)
+
+*Why do you want us to fill out this form?*  We ask for this specific form because it gives us more information to understand what you encountered at the time of your comments and feedback.  It tells us what page you are on, what page you came from, and gives us a rough screen shot of the page you are looking at.  Specifically, it uses a script to generate an image of what is displayed on the page and sends that; it does not send a full screenshot of you computer nor does it have access to anything outside your currently open browser window.  A thumbnail of the screenshot we receive as well as all information sent to us is displayed in the pop-up form you fill out.
 
 
 ## Current Needs and Descriptions
