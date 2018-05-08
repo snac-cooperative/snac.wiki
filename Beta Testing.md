@@ -125,4 +125,4 @@ Searching and finding a Resource to manage, you can choose the pencil icon on th
 
 ## Reports
 
-Reports are generated weekly and publicly available at [http://snaccooperative.org/stats](http://snaccooperative.org/stats).  The test version of the stats are available on snac-dev at [http://snac-dev.iath.virginia.edu/stats](http://snac-dev.iath.virginia.edu/statas).  Please let us know if there is any additional information you would like to see available on that page or any feedback on presentation of the data shown.
+Reports are generated weekly and publicly available at [http://snaccooperative.org/stats](http://snaccooperative.org/stats).  The test version of the stats are available on snac-dev at [http://snac-dev.iath.virginia.edu/stats](http://snac-dev.iath.virginia.edu/stats).  Please let us know if there is any additional information you would like to see available on that page or any feedback on presentation of the data shown.
