@@ -1,8 +1,8 @@
 We have a current need for testing the following:
 
-- Merge
-- Resource Editing
-- Reports
+- [Merge](#Merge)
+- [Resource Editing](#Resource-Editing)
+- [Reports](#Reports)
 
 # Reporting issues as a Beta Tester
 
