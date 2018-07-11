@@ -2,7 +2,6 @@ We have a current need for testing the following:
 
 - [Merge](#merge)
 - [Reports](#reports)
-- [Name Parser](#name-parser)
 
 # Reporting issues as a Beta Tester
 
@@ -78,13 +77,3 @@ After the merge succeeds, you will be sent to the detailed view page for the new
 ## Reports
 
 Reports are generated weekly and publicly available at [http://snaccooperative.org/stats](http://snaccooperative.org/stats).  The test version of the stats are available on snac-dev at [http://snac-dev.iath.virginia.edu/stats](http://snac-dev.iath.virginia.edu/stats).  Please let us know if there is any additional information you would like to see available on that page or any feedback on presentation of the data shown.
-
-## Name Parser
-
-You can now automatically parse Name Entries into name components. Simply start editing a Name Entry, click the "Parse" button, and verify that the resulting name is correct.
-
-![](https://thumbs.gfycat.com/AnyLiquidIcelandichorse-size_restricted.gif)
-
-But the parser isn't perfect! If a name as written is ambiguous, the parser will give some possible interpretations. In these cases, select the best version and make any edits as need be, or cancel and edit by hand. The parser will be less accurate when names are missing punctuation, contain extra or unusual parts, or are in other languages.
-
-![](https://thumbs.gfycat.com/SmugShamelessAustrianpinscher-size_restricted.gif)
