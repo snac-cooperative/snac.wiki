@@ -3,6 +3,7 @@
 Features added May 2018:
 
 - [Resource Editing](#resource-editing)
+- [Name Parser](#name-parser)
 
 ## Resource Editing
 
@@ -52,3 +53,12 @@ Searching and finding a Resource to manage, you can choose the pencil icon on th
 
 ![Resource Management Edit Form](images/resource/resource-manageedit.png) 
 
+## Name Parser
+
+You can now automatically parse Name Entries into name components. Simply start editing a Name Entry, click the "Parse" button, and verify that the resulting name is correct.
+
+![](https://thumbs.gfycat.com/AnyLiquidIcelandichorse-size_restricted.gif)
+
+But the parser isn't perfect! If a name as written is ambiguous, the parser will give some possible interpretations. In these cases, select the best version and make any edits as need be, or cancel and edit by hand. The parser will be less accurate when names are missing punctuation, contain extra or unusual parts, or are in other languages.
+
+![](https://thumbs.gfycat.com/SmugShamelessAustrianpinscher-size_restricted.gif)
