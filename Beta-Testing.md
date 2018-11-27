@@ -1,8 +1,9 @@
 We have a current need for testing the following:
 
-- [Merge](#merge)
-- [Reports](#reports)
 
+- [Reports](#reports)
+- [Resource Merge](#resource-merge)
+- [Merge]('#constellation-merge')
 # Reporting issues as a Beta Tester
 
 In the course of beta testing, please submit any comments and problems you come across in the course of attempting any features.  These comments could include:
@@ -28,7 +29,18 @@ Please fill out the form (shown below) that appears with your comments and conta
 
 Below is a listing of our current beta test needs and descriptions of their processes.  Please use them as guidelines, but also "test around" them; that is, try something that deviates from the instructions below to see if it still works or produces an error message.  We expect users to differ in their approaches to find what works best for them, and we want to ensure that our system is robust enough to handle it all.  Thanks so much!
 
-## Merge
+## Reports
+
+Reports can be found on at [http://snaccooperative.org/reports] (http://snaccooperative.org/reports).  The test version of the stats are available on snac-dev at [http://snac-dev.iath.virginia.edu/reports](http://snac-dev.iath.virginia.edu/reports).  Please let us know if there is any additional information you would like to see available on that page or any feedback on presentation of the data shown.
+
+## Resource Merge
+Occasionally, you might find two copies of the same resource in SNAC. In these cases, you can use Resource Merge to combine the two duplicates together. Simply go to the Resource Search page and add both resources to the cart. Then click the "Compare" button to the right of the cart. 
+
+You will then be able to select which copy of the resource to keep, and which to delete. SNAC will then move all the Resource Relationships into the chosen resource and delete the discarded resource.
+
+
+
+## Constellation Merge
 
 There are multiple methods for merging to test out:
 
@@ -74,6 +86,3 @@ Once you have finished, there are a few options at the top to continue.  The "Au
 
 After the merge succeeds, you will be sent to the detailed view page for the new merged Constellation where you can enter editing mode to make modifications.
 
-## Reports
-
-Reports are generated weekly and publicly available at [http://snaccooperative.org/stats](http://snaccooperative.org/stats).  The test version of the stats are available on snac-dev at [http://snac-dev.iath.virginia.edu/stats](http://snac-dev.iath.virginia.edu/stats).  Please let us know if there is any additional information you would like to see available on that page or any feedback on presentation of the data shown.
