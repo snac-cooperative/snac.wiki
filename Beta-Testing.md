@@ -35,13 +35,13 @@ Reports can be found on at [http://snaccooperative.org/reports](http://snaccoope
 
 ## Resource Merge
 Occasionally, you might find two copies of the same resource in SNAC. In these cases, you can use Resource Merge to combine the two duplicates together. Simply go to the Resource Search page and add both resources to the cart. 
-![resource-merge-1](images/resource-merge-1.png)
+![resource-merge-1](images/resource/resource-merge-1.png)
 
 Then click the "Compare" button to the right of the cart. 
-![resource-merge-1](images/resource-merge-2.png)
+![resource-merge-1](images/resource/resource-merge-2.png)
 
 You will then be able to select which copy of the resource to keep, and which to delete. SNAC will then move all the Resource Relationships into the chosen resource and delete the discarded resource.
-![resource-merge-1](images/resource-merge-3.png)
+![resource-merge-1](images/resource/resource-merge-3.png)
 
 
 ## Constellation Merge
