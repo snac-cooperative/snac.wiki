@@ -40,7 +40,7 @@ Occasionally, you might find two copies of the same resource in SNAC. In these c
 Then click the "Compare" button to the right of the cart. 
 ![resource-merge-1](images/resource/resource-merge-2.png)
 
-You will then be able to select which copy of the resource to keep, and which to delete. SNAC will then move all the Resource Relationships into the chosen resource and delete the discarded resource.
+You will then be able to select which copy of the resource to keep, and which to delete. Hit the "Confirm Merge" move all the Resource Relationships into the chosen resource and discard the other resource.
 ![resource-merge-1](images/resource/resource-merge-3.png)
 
 
