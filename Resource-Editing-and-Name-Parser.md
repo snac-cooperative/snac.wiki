@@ -1,6 +1,4 @@
-# Recently Added Features
-
-Features added May 2018:
+# Resource Features
 
 - [Resource Editing](#resource-editing)
 - [Name Parser](#name-parser)
@@ -51,7 +49,7 @@ Choosing Manage Resources will bring up the Resource search and management page 
 
 Searching and finding a Resource to manage, you can choose the pencil icon on the left to edit the Resource.  That link will open a form identical to the form that appears in the Constellation edit page with the information pre-filled.  Alternatively, clicking the "Add New Resource" button will provide the same form ready for adding new information.
 
-![Resource Management Edit Form](images/resource/resource-manageedit.png) 
+![Resource Management Edit Form](images/resource/resource-manageedit.png)
 
 ## Name Parser
 
