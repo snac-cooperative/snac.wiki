@@ -1,8 +1,8 @@
 
 #### Currently in Beta Testing:
-- [View Shared Resources](See-Shared-Resources.md)
-- [Holdings Tab](See-Shared-Resources.md#holdings-tab)
-- [Concept Vocabulary](Concept-Vocabulary.md)
+- [View Shared Resources](See-Shared-Resources)
+- [Holdings Tab](See-Shared-Resources#holdings-tab)
+- [Concept Vocabulary](Concept-Vocabulary)
 
 
 ###### Older Features
