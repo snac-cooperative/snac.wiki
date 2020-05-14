@@ -1,5 +1,3 @@
-# Adding and working with form elements
-
 The templating system for SNAC works by using [`Twig`](https://twig.symfony.com/) templating system. The templates are located in the directory:
 
 ```html
