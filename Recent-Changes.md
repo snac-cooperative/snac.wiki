@@ -7,7 +7,7 @@ Finally, we are in the process of removing auto-generated sources from the origi
 
 ### **Summary of Changes by tab**
 
-**Core Data** tab is now the **Name Entries** tab
+### **Core Data** tab is now the **Name Entries** tab
 
 Before
 Image 1
