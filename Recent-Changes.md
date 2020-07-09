@@ -14,15 +14,15 @@ Before
 ![](https://drive.google.com/file/d/1qviv5kCPUiRdKbN5UJiXfUhsMTzxn_it/view?usp=sharing)
 
 After
-Image 2
+![](https://drive.google.com/uc?export=view&id=18RyM-ntTxjENI7mscMRMcVSRob45Bxrf)
 
 ### On the History tab ...
 General Contexts and Structure or Genealogies elements are now grayed out:
 Before
-Image 3
+![](https://drive.google.com/uc?export=view&id=1B9wlWysJ7CShlXinW1WcxZS8K87zjV93)
 
 After
-Image 4
+![](https://drive.google.com/uc?export=view&id=1MGgu_E3-Xg4WQqaGsPltA-UKqxwVC6_0)
 
 
 ### On the **Relations** tab
@@ -30,10 +30,10 @@ Image 4
 Removed **Other Entity IDs (Same As)** element:
 
 Before
-Image 5
+![](https://drive.google.com/uc?export=view&id=1ihjE2KC-eBwcdg2kpYiwXUcBQzZ931Ef)
 
 After
-Image 6
+![](https://drive.google.com/uc?export=view&id=1PPmSCGfN_d0OtZpJy962r677h77uGiiT)
 
 
 ### On the **Corporate Description** tab
@@ -41,7 +41,7 @@ Image 6
 **Legal Statuses** and **Mandates** element  are now grayed out:
 
 Before
-Image 7
+![](https://drive.google.com/uc?export=view&id=1E49KSNPTt2FHe-REmwfevpzt4S4N1rCH)
 
 After
 Image 8
