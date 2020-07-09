@@ -34,7 +34,7 @@ After
 Image 6
 
 
-### On the **Corporate Description **tab
+### On the **Corporate Description** tab
 
 **Legal Statuses** and **Mandates** element  are now grayed out:
 
