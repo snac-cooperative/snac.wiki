@@ -4,6 +4,8 @@ This month the SNAC Technical Team will roll out an update to **Source** and **C
 
 Finally, we are in the process of removing auto-generated sources from the original data ingest and migrating them to the Revision History, to clarify the difference between machine-gathered information and human-made citations.
 
+If you have questions about these changes, please submit them via the **"?"** feature in [SNACCooperative.org](https://snaccooperative.org).
+
 
 ### **Summary of Changes by tab**
 ### Core Data tab is now the Name Entries tab
@@ -75,29 +77,29 @@ Image 14
 
 ### **Cite** (_green Cite button_ functionality found on all elements)
 
-
+Image 15
 
 Editors will no longer search for quick citations via the _Source Name_ search. To add quick citations via the **Cite** function, editors will search on the title of the source found in the **Citation** element from within the **Source**.
 
 Before
-Image 15
+Image 16
 
 After
-Image 16
+Image 17
 
 
 ### Also on the **Cite** elements …
 
 **Subcitation** field has been removed:
 Before
-Image 17
+Image 18
 
 After
-Image 18
+Image 19
 
 ### Other changes ...
 **Wider editing forms:**
-Image 19
+Image 20
 
 Updated tooltips:
-Image 20
+Image 21
