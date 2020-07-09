@@ -12,49 +12,37 @@ If you have questions about these changes, please submit them via the **"?"** fe
 
 Before
 
-<img src="https://drive.google.com/uc?export=view&id=1qviv5kCPUiRdKbN5UJiXfUhsMTzxn_it" width = "50%">
+<img src="https://drive.google.com/uc?export=view&id=1qviv5kCPUiRdKbN5UJiXfUhsMTzxn_it" width = "100%">
 
 After
 
-<img src="https://drive.google.com/uc?export=view&id=18RyM-ntTxjENI7mscMRMcVSRob45Bxrf" width = "50%">
+<img src="https://drive.google.com/uc?export=view&id=18RyM-ntTxjENI7mscMRMcVSRob45Bxrf" width = "100%">
 
 
 ### On the History tab ...
 General Contexts and Structure or Genealogies elements are now grayed out:
 
-<img src="https://drive.google.com/uc?export=view&id=1MGgu_E3-Xg4WQqaGsPltA-UKqxwVC6_0" width = "50%">
+<img src="https://drive.google.com/uc?export=view&id=1MGgu_E3-Xg4WQqaGsPltA-UKqxwVC6_0" width = "25%">
 
 
 ### On the **Relations** tab
 
 Removed **Other Entity IDs (Same As)** element:
 
-Before
-<img src="https://drive.google.com/uc?export=view&id=1ihjE2KC-eBwcdg2kpYiwXUcBQzZ931Ef" width = "50%">
-
-After
-
-<img src="https://drive.google.com/uc?export=view&id=1PPmSCGfN_d0OtZpJy962r677h77uGiiT" width = "50%">
-
-
 ### On the **Corporate Description** tab
 
 **Legal Statuses** and **Mandates** element  are now grayed out:
 
-Before
-
-<img src="https://drive.google.com/uc?export=view&id=1E49KSNPTt2FHe-REmwfevpzt4S4N1rCH" width = "50%">
-
 After
 
-<img src="https://drive.google.com/uc?export=view&id=1cS04-IMsvQ2KBoJowLsMTGxfbEXPM3ZL" width = "50%">
-
+<img src="https://drive.google.com/uc?export=view&id=1cS04-IMsvQ2KBoJowLsMTGxfbEXPM3ZL" width = "25%">
 
 ### **Control** tab becomes **Control Data** tab
 Before
 Image 9
 
 After
+<img src="https://drive.google.com/uc?export=view&id=1ZaNax7JPrsq77iMCdSCtBSOakDYxIxoG" width = "100%">
 Image 10
 
 N.B.: The _Convention Declaration_ element is currently inactive and serves as a placeholder for future functionality.
