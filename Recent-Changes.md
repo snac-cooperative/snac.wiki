@@ -14,7 +14,7 @@ Before
 ![](https://drive.google.com/file/d/1qviv5kCPUiRdKbN5UJiXfUhsMTzxn_it/view?usp=sharing)
 
 After
-![](https://drive.google.com/uc?export=view&id=18RyM-ntTxjENI7mscMRMcVSRob45Bxrf)
+<img src="https://drive.google.com/uc?export=view&id=1qviv5kCPUiRdKbN5UJiXfUhsMTzxn_it" style=" max-width: 30%; height: auto"/>
 
 ### On the History tab ...
 General Contexts and Structure or Genealogies elements are now grayed out:
