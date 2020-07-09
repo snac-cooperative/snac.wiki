@@ -11,7 +11,7 @@ If you have questions about these changes, please submit them via the **"?"** fe
 ### Core Data tab is now the Name Entries tab
 
 Before
-Image 1
+![](https://drive.google.com/file/d/1qviv5kCPUiRdKbN5UJiXfUhsMTzxn_it/view?usp=sharing)
 
 After
 Image 2
