@@ -11,18 +11,18 @@ If you have questions about these changes, please submit them via the **"?"** fe
 ### Core Data tab is now the Name Entries tab
 
 Before
-![](https://drive.google.com/file/d/1qviv5kCPUiRdKbN5UJiXfUhsMTzxn_it/view?usp=sharing)
+Image1
 
 After
-<img src="https://drive.google.com/uc?export=view&id=1qviv5kCPUiRdKbN5UJiXfUhsMTzxn_it" style=" max-width: 30%; height: auto"/>
+Image2
 
 ### On the History tab ...
 General Contexts and Structure or Genealogies elements are now grayed out:
 Before
-![](https://drive.google.com/uc?export=view&id=1B9wlWysJ7CShlXinW1WcxZS8K87zjV93)
+Image3
 
 After
-![](https://drive.google.com/uc?export=view&id=1MGgu_E3-Xg4WQqaGsPltA-UKqxwVC6_0)
+Image4
 
 
 ### On the **Relations** tab
@@ -30,10 +30,10 @@ After
 Removed **Other Entity IDs (Same As)** element:
 
 Before
-![](https://drive.google.com/uc?export=view&id=1ihjE2KC-eBwcdg2kpYiwXUcBQzZ931Ef)
+Image5
 
 After
-![](https://drive.google.com/uc?export=view&id=1PPmSCGfN_d0OtZpJy962r677h77uGiiT)
+Image6
 
 
 ### On the **Corporate Description** tab
@@ -41,7 +41,7 @@ After
 **Legal Statuses** and **Mandates** element  are now grayed out:
 
 Before
-![](https://drive.google.com/uc?export=view&id=1E49KSNPTt2FHe-REmwfevpzt4S4N1rCH)
+Image7
 
 After
 Image 8
