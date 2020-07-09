@@ -6,8 +6,7 @@ Finally, we are in the process of removing auto-generated sources from the origi
 
 
 ### **Summary of Changes by tab**
-
-### **Core Data** tab is now the **Name Entries** tab
+### Core Data tab is now the Name Entries tab
 
 Before
 Image 1
@@ -15,9 +14,8 @@ Image 1
 After
 Image 2
 
-### On the **History** tab ...
-
-**General Contexts** and **Structure or Genealogies** elements are now grayed out:
+### On the History tab ...
+General Contexts and Structure or Genealogies elements are now grayed out:
 Before
 Image 3
 
@@ -35,7 +33,10 @@ Image 5
 After
 Image 6
 
-### Core Data tab is now the Name Entries tab
+
+### On the **Corporate Description **tab
+
+**Legal Statuses** and **Mandates** element  are now grayed out:
 
 Before
 Image 7
@@ -43,42 +44,12 @@ Image 7
 After
 Image 8
 
-### On the History tab ...
-General Contexts and Structure or Genealogies elements are now grayed out:
+### **Control** tab becomes **Control Data** tab
 Before
 Image 9
 
 After
 Image 10
-
-
-### On the **Relations** tab
-
-Removed **Other Entity IDs (Same As)** element:
-
-Before
-Image 11
-
-After
-Image 12
-
-
-### On the **Corporate Description **tab
-
-**Legal Statuses** and **Mandates** element  are now grayed out:
-
-Before
-Image 13
-
-After
-Image 14
-
-### **Control** tab becomes **Control Data** tab
-Before
-Image 15
-
-After
-Image 16
 
 N.B.: The _Convention Declaration_ element is currently inactive and serves as a placeholder for future functionality.
 
@@ -86,20 +57,20 @@ N.B.: The _Convention Declaration_ element is currently inactive and serves as a
 ### **Sources** tab is new …
 Sources previously entered on the Control tab will be entered on the new Sources tab.
 Before
-Image 17
+Image 11
 
 After
-Image 18
+Image 12
 
 ### Other changes relating to Sources ...
 
 Removed the **Source Name** field
 
 Before
-Image 19
+Image 13
 
 After
-Image 20
+Image 14
 
 
 ### **Cite** (_green Cite button_ functionality found on all elements)
@@ -109,24 +80,24 @@ Image 20
 Editors will no longer search for quick citations via the _Source Name_ search. To add quick citations via the **Cite** function, editors will search on the title of the source found in the **Citation** element from within the **Source**.
 
 Before
-Image 21
+Image 15
 
 After
-Image 22
+Image 16
 
 
 ### Also on the **Cite** elements …
 
 **Subcitation** field has been removed:
 Before
-Image 23
+Image 17
 
 After
-Image 24
+Image 18
 
 ### Other changes ...
 **Wider editing forms:**
-Image 25
+Image 19
 
 Updated tooltips:
-Image 26
+Image 20
